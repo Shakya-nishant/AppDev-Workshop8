@@ -1,0 +1,49 @@
+﻿@page "/calculator"
+
+<h3>Simple Calculator</h3>
+
+<div class="mb-3">
+    <input type="number" class="form-control mb-2" @bind="Number1" placeholder="Enter first number" />
+    <input type="number" class="form-control mb-2" @bind="Number2" placeholder="Enter second number" />
+</div>
+
+<div class="mb-3">
+    <button class="btn btn-primary me-2" @onclick="Add">Add</button>
+    <button class="btn btn-secondary me-2" @onclick="Subtract">Subtract</button>
+    <button class="btn btn-success me-2" @onclick="Multiply">Multiply</button>
+    <button class="btn btn-danger" @onclick="Divide">Divide</button>
+</div>
+
+<h4>Result: @Result</h4>
+
+@code {
+    // Two-way bound properties
+    double Number1;
+    double Number2;
+
+    double Result;
+
+    // Event handlers
+    void Add()
+    {
+        Result = Number1 + Number2;
+    }
+
+    void Subtract()
+    {
+        Result = Number1 - Number2;
+    }
+
+    void Multiply()
+    {
+        Result = Number1 * Number2;
+    }
+
+    void Divide()
+    {
+        if (Number2 != 0)
+            Result = Number1 / Number2;
+        else
+            Result = 0;
+    }
+}

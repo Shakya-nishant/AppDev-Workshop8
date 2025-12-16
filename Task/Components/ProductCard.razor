@@ -1,0 +1,22 @@
+﻿@using Task.Components.models
+
+<div class="card m-3 shadow-sm" style="width: 18rem;">
+    <img src="@Product.ImageUrl" class="card-img-top" />
+
+    <div class="card-body">
+        <h5 class="card-title">@Product.Name</h5>
+
+        <p class="card-text">
+            <strong>Price:</strong> $@Product.Price
+        </p>
+
+        <p class="card-text">
+            ❤️ @Product.Likes Likes
+        </p>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public Product Product { get; set; }
+}

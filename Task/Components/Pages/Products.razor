@@ -1,0 +1,40 @@
+﻿@page "/products"
+@layout ProductLayout
+@using Task.Components.models
+
+
+<h2>Products</h2>
+
+<div class="d-flex flex-wrap">
+    @foreach (var item in ProductList)
+    {
+        <ProductCard Product="item" />
+    }
+</div>
+
+@code {
+    List<Product> ProductList = new()
+    {
+        new Product
+        {
+            Name = "Laptop",
+            Price = 1200,
+            Likes = 45,
+            ImageUrl = "https://images.unsplash.com/photo-1541807084-5c52b6b3adef"
+        },
+        new Product
+        {
+            Name = "Phone",
+            Price = 800,
+            Likes = 60,
+            ImageUrl = "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb"
+        },
+        new Product
+        {
+            Name = "Headphones",
+            Price = 150,
+            Likes = 30,
+            ImageUrl = "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb"
+        }
+    };
+}

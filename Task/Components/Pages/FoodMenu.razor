@@ -1,0 +1,48 @@
+﻿@page "/food-menu"
+@using System.Linq
+@using workshop8.Components.models
+@using workshop8.Components.shared
+
+<h3 class="text-center mb-4">Food Menu</h3>
+
+<div class="text-center mb-3">
+    <button class="btn btn-outline-primary me-2" @onclick="SortByPrice">
+        Sort by Price
+    </button>
+
+    <button class="btn btn-outline-success" @onclick="SortByName">
+        Sort by Name
+    </button>
+</div>
+
+<p class="text-center">Items count: @FoodItems.Count</p>
+
+<div class="d-flex flex-wrap justify-content-center">
+    @foreach (var item in FoodItems)
+    {
+        <ItemCard
+            Name="@item.Name"
+            Ingredients="@item.Ingredients"
+            Price="@item.Price" />
+    }
+</div>
+
+@code {
+    List<FoodItem> FoodItems = new()
+    {
+        new FoodItem { Name="Pizza", Ingredients="Cheese, Tomato", Price=12.99m },
+        new FoodItem { Name="Burger", Ingredients="Beef, Lettuce", Price=8.50m },
+        new FoodItem { Name="Pasta", Ingredients="Cream, Mushroom", Price=10.75m },
+        new FoodItem { Name="Fried Rice", Ingredients="Rice, Veggies", Price=7.99m }
+    };
+
+    void SortByPrice()
+    {
+        FoodItems = FoodItems.OrderBy(f => f.Price).ToList();
+    }
+
+    void SortByName()
+    {
+        FoodItems = FoodItems.OrderBy(f => f.Name).ToList();
+    }
+}

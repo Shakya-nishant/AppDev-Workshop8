@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\AppDev\\WorkShop8\\Task\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\Task.styles.css",
+      "PackagePath": "staticwebassets\\Task.styles.css"
+    },
+    {
+      "Id": "D:\\AppDev\\WorkShop8\\Task\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\AppDev\\WorkShop8\\Task\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\AppDev\\WorkShop8\\Task\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\AppDev\\WorkShop8\\Task\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Task.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.Task.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.Task.props",
+      "PackagePath": "build\\Task.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.Task.props",
+      "PackagePath": "buildMultiTargeting\\Task.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.Task.props",
+      "PackagePath": "buildTransitive\\Task.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
